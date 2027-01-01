@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="215" viewBox="0 0 980 215"><rect width="980" height="215" rx="10" fill="#0b1020"/><circle cx="22" cy="20" r="6" fill="#ff5f57"/><circle cx="44" cy="20" r="6" fill="#febc2e"/><circle cx="66" cy="20" r="6" fill="#28c840"/><text x="88" y="25" fill="#8b9bb4" font-family="monospace" font-size="13">Day 54 - Embedded.Systems.Engineering.Days.51.To.55 - actual test output</text><text x="18" y="58" fill="#d6deeb" font-family="monospace" font-size="13">$ gcc -std=c11 -Wall -Wextra -Werror -pedantic -O2 -o test_motor_thermal motor_thermal.c test_main.c -lm</text>
+<text x="18" y="77" fill="#d6deeb" font-family="monospace" font-size="13">compile: clean, no warnings</text>
+<text x="18" y="96" fill="#d6deeb" font-family="monospace" font-size="13">$ ./test_motor_thermal</text>
+<text x="18" y="115" fill="#d6deeb" font-family="monospace" font-size="13">Motor thermal protection (10 A rated, class 10 unless noted)</text>
+<text x="18" y="134" fill="#d6deeb" font-family="monospace" font-size="13">  1.5x rated (15 A) sustained : thermal trip at 240 s</text>
+<text x="18" y="153" fill="#d6deeb" font-family="monospace" font-size="13">  7.2x rated (72 A) locked rotor: thermal trip at 7.0 s</text>
+<text x="18" y="172" fill="#d6deeb" font-family="monospace" font-size="13">  13x rated (130 A) fault     : instant trip, state 3</text>
+<text x="18" y="191" fill="#d6deeb" font-family="monospace" font-size="13">48/48 checks passed</text>
+<text x="18" y="210" fill="#d6deeb" font-family="monospace" font-size="13">exit=0</text></svg>
